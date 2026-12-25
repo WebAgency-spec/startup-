@@ -2,130 +2,151 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080910">
-  <meta name="description" content="S Web Agency builds modern, responsive websites for growing businesses. Clear scope, thoughtful design and custom development.">
-  <title>S Web Agency — Digital experiences built to move business forward</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="S Web Agency — independent digital studio creating thoughtful websites for ambitious businesses.">
+  <title>S Web Agency — Make your next move unmissable</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=20261225-fix">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <nav class="nav" id="nav">
-    <div class="nav-inner wrap">
-      <a class="brand" href="#top" aria-label="S Web Agency home"><span class="brand-mark">S</span><span>WEB<span class="brand-muted">AGENCY</span></span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
-      <div class="nav-links" id="navLinks">
-        <a href="#studio">Studio</a><a href="#services">Services</a><a href="#work">Selected work</a><a href="#process">Approach</a><a href="#pricing">Pricing</a>
-        <a class="nav-cta" href="#contact">Start a project <span>↗</span></a>
-      </div>
-    </div>
-  </nav>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="S Web Agency home"><span class="mark">S<span>✳</span></span><span class="wordmark-text">S / WEB<br><small>INDEPENDENT DIGITAL STUDIO</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#studio">Studio</a><a href="#services">Services</a><a href="#work">Selected work</a><a href="#demo-library">Live demos</a><a href="#process">Process</a><a href="#pricing">Pricing</a>
+      <a class="nav-cta" href="#contact">Start a project <span>↗</span></a>
+    </nav>
+  </header>
 
-  <main id="top">
-    <header class="hero section-shell">
-      <div class="hero-grid wrap">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="live-dot"></span> INDEPENDENT DIGITAL STUDIO <span class="eyebrow-line"></span> INDIA / WORLDWIDE</div>
-          <h1>Make your next<br>move <span class="type-gradient">unmissable.</span></h1>
-          <p class="hero-lede">We design and build thoughtful websites for businesses ready to look sharper, communicate clearly and grow with confidence.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#contact">Let’s build something <span>↗</span></a><a class="text-link" href="#work">Explore our approach <span>↓</span></a></div>
-          <div class="hero-proof"><div class="proof-avatars"><span>S</span><span>W</span><span>+</span></div><p><strong>A small, hands-on team.</strong><br>Direct communication from first idea to launch.</p></div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-topline"><span>INDEPENDENT DIGITAL STUDIO</span><span>INDIA / WORKING WORLDWIDE</span><span class="availability"><i></i> AVAILABLE FOR SELECT PROJECTS</span></div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal">GOOD IDEAS DESERVE A GREAT DIGITAL HOME.</p>
+        <h1 class="reveal">Make your next<br><em>move</em> unmissable<span class="period">.</span></h1>
+        <div class="hero-bottom reveal"><p>We design and build thoughtful digital experiences for businesses ready to look sharper, communicate clearly and move forward.</p><a class="round-link" href="#work" aria-label="Explore selected work">↓</a></div>
+      </div>
+      <div class="hero-stage reveal">
+        <div class="stage-orbit orbit-one"></div><div class="stage-orbit orbit-two"></div>
+        <div class="stage-label label-left">DIGITAL<br>WITH INTENT</div><div class="stage-label label-right">DESIGN / BUILD<br>001 — 026</div>
+        <div class="browser-card">
+          <div class="browser-bar"><div class="traffic"><i></i><i></i><i></i></div><span>yourbrand.in</span><span>↗</span></div>
+          <div class="browser-content"><div class="mock-nav"><b>STUDIO<span>®</span></b><span>ABOUT&nbsp;&nbsp;&nbsp; WORK&nbsp;&nbsp;&nbsp; CONTACT</span></div><div class="mock-hero"><span>AN INDEPENDENT CREATIVE PRACTICE</span><strong>Ideas into<br><i>impact.</i></strong><div class="mock-bottom"><span>Strategy / Design / Development</span><b>SCROLL TO EXPLORE ↓</b></div></div><div class="mock-shape shape-a"></div><div class="mock-shape shape-b"></div></div>
         </div>
-        <div class="hero-art" aria-label="Abstract layered website interface preview">
-          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-          <div class="art-glow"></div>
-          <div class="browser-card browser-back"><div class="browser-top"><b></b><b></b><b></b><span>yourbrand.in</span></div><div class="back-lines"><i></i><i></i><i></i></div></div>
-          <div class="browser-card browser-front">
-            <div class="browser-top"><b></b><b></b><b></b><span>STUDIO / 001</span><small>↗</small></div>
-            <div class="mock-content"><div class="mock-kicker">A BETTER DIGITAL PRESENCE</div><div class="mock-title">Built for<br><em>what’s next.</em></div><div class="mock-line"></div><div class="mock-bottom"><span>DESIGN<br>DEVELOP<br>DELIVER</span><div class="mock-orb">S</div></div></div>
-          </div>
-          <div class="floating-chip chip-top"><span class="chip-icon">✳</span><span>DESIGN WITH<br><b>INTENTION</b></span></div>
-          <div class="floating-chip chip-bottom"><span class="chip-check">✓</span><span>RESPONSIVE<br><b>BY DEFAULT</b></span></div>
-          <div class="art-index">01 — DIGITAL EXPERIENCES</div>
-        </div>
+        <div class="floating-note note-one"><span>✳</span> BUILT AROUND<br>YOUR BUSINESS</div><div class="floating-note note-two"><b>01—06</b><br>THE DETAILS<br>MAKE THE DIFFERENCE</div>
       </div>
-      <div class="hero-bottom wrap"><span>SCROLL TO EXPLORE</span><div class="scroll-track"><i></i></div><span>01 / 06</span></div>
-    </header>
-
-    <section class="ticker" aria-label="Our capabilities"><div class="ticker-track"><span>STRATEGY</span><b>✳</b><span>DESIGN</span><b>✳</b><span>DEVELOPMENT</span><b>✳</b><span>EXPERIENCE</span><b>✳</b><span>STRATEGY</span><b>✳</b><span>DESIGN</span><b>✳</b><span>DEVELOPMENT</span><b>✳</b><span>EXPERIENCE</span><b>✳</b></div></section>
-
-    <section class="intro section-shell" id="studio">
-      <div class="wrap intro-grid reveal">
-        <div><div class="eyebrow">01 / THE STUDIO</div><h2>Good websites do more than <span class="muted-gradient">look good.</span></h2></div>
-        <div class="intro-copy"><p class="large-copy">They make a business easier to understand, easier to trust and easier to choose.</p><p>We’re a young, hands-on web studio focused on making modern digital experiences accessible to small businesses, founders and growing teams. No mystery process. No unnecessary layers. Just considered design and clean development.</p><a class="under-link" href="#process">A little about how we work <span>↗</span></a></div>
-      </div>
-      <div class="wrap principle-row reveal"><div class="principle"><span>01</span><strong>Clarity first</strong><p>Every page has a purpose and every interaction has a reason.</p></div><div class="principle"><span>02</span><strong>Built around you</strong><p>Your goals, audience and identity shape the experience.</p></div><div class="principle"><span>03</span><strong>Made to work everywhere</strong><p>Responsive layouts designed for real screens and real people.</p></div></div>
+      <div class="hero-foot"><span>SCROLL TO DISCOVER</span><span>01 / 06</span><span>DESIGNED WITH INTENTION. BUILT WITH CARE.</span></div>
     </section>
 
-    <section class="services section-shell" id="services">
-      <div class="wrap"><div class="section-heading reveal"><div><div class="eyebrow">02 / WHAT WE DO</div><h2>Digital, <span class="muted-gradient">without the noise.</span></h2></div><p>From the first landing page to a complete business presence, we shape the right solution for the job.</p></div>
-        <div class="service-list">
-          <article class="service-row reveal"><span class="service-no">01</span><div class="service-symbol">↗</div><div class="service-main"><h3>Business websites</h3><p>A confident home for your brand, services, story and contact details.</p></div><div class="service-tags"><span>Multi-page</span><span>Responsive</span></div><span class="row-arrow">↗</span></article>
-          <article class="service-row reveal"><span class="service-no">02</span><div class="service-symbol">◫</div><div class="service-main"><h3>Landing pages</h3><p>Focused pages for launches, campaigns and one clear next step.</p></div><div class="service-tags"><span>Campaigns</span><span>Conversion-led</span></div><span class="row-arrow">↗</span></article>
-          <article class="service-row reveal"><span class="service-no">03</span><div class="service-symbol">✳</div><div class="service-main"><h3>UI / UX design</h3><p>Visual systems and intuitive journeys that make information feel effortless.</p></div><div class="service-tags"><span>Wireframes</span><span>Interface</span></div><span class="row-arrow">↗</span></article>
-          <article class="service-row reveal"><span class="service-no">04</span><div class="service-symbol">⟳</div><div class="service-main"><h3>Website redesigns</h3><p>A thoughtful refresh for websites that no longer represent your business.</p></div><div class="service-tags"><span>Modernisation</span><span>Accessibility</span></div><span class="row-arrow">↗</span></article>
-          <article class="service-row reveal"><span class="service-no">05</span><div class="service-symbol">⌘</div><div class="service-main"><h3>Custom development</h3><p>Hand-built HTML, CSS and JavaScript, shaped around your requirements.</p></div><div class="service-tags"><span>Custom code</span><span>Performance</span></div><span class="row-arrow">↗</span></article>
-        </div>
+    <div class="ticker" aria-hidden="true"><div>STRATEGY <b>✳</b> DESIGN <b>✳</b> DEVELOPMENT <b>✳</b> DIGITAL EXPERIENCES <b>✳</b> STRATEGY <b>✳</b> DESIGN <b>✳</b> DEVELOPMENT <b>✳</b> DIGITAL EXPERIENCES <b>✳</b></div></div>
+
+    <section class="section studio-section" id="studio">
+      <div class="section-kicker"><span>01 / THE STUDIO</span><span>SMALL STUDIO. BIG PICTURE.</span></div>
+      <div class="studio-grid"><h2 class="reveal">Good websites<br>do more than<br><em>look good.</em></h2><div class="studio-copy reveal"><p class="lead">They make a business easier to understand, easier to trust and easier to choose.</p><p>We’re a hands-on web studio focused on making modern digital experiences accessible to small businesses, founders and growing teams. No mystery process. No unnecessary layers. Just considered design and clean development.</p><a class="text-link" href="#process">A little about how we work <span>↗</span></a></div></div>
+      <div class="principles"><article><span>01</span><h3>Clarity first</h3><p>Every page has a purpose. Every interaction earns its place.</p></article><article><span>02</span><h3>Built around you</h3><p>Your goals, audience and identity shape the experience.</p></article><article><span>03</span><h3>Made to work everywhere</h3><p>Responsive layouts designed for real screens and real people.</p></article></div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-kicker"><span>02 / WHAT WE DO</span><span>THOUGHTFUL BY DESIGN</span></div>
+      <div class="section-heading"><h2 class="reveal">Digital, without<br><em>the noise.</em></h2><p class="reveal">From the first landing page to a complete business presence, we shape the right solution for the job.</p></div>
+      <div class="service-list">
+        <article class="service-row"><span class="service-no">01</span><span class="service-icon">↗</span><div><h3>Business websites</h3><p>A confident home for your brand, services, story and contact details.</p></div><span class="service-tags">MULTI-PAGE / RESPONSIVE</span><span class="service-arrow">↗</span></article>
+        <article class="service-row"><span class="service-no">02</span><span class="service-icon">▤</span><div><h3>Landing pages</h3><p>Focused pages for launches, campaigns and one clear next step.</p></div><span class="service-tags">CAMPAIGNS / CONVERSION</span><span class="service-arrow">↗</span></article>
+        <article class="service-row"><span class="service-no">03</span><span class="service-icon">✳</span><div><h3>UI / UX design</h3><p>Visual systems and intuitive journeys that make information feel effortless.</p></div><span class="service-tags">WIREFRAMES / INTERFACES</span><span class="service-arrow">↗</span></article>
+        <article class="service-row"><span class="service-no">04</span><span class="service-icon">⟳</span><div><h3>Website redesigns</h3><p>A thoughtful refresh for websites that no longer represent your business.</p></div><span class="service-tags">MODERNISATION / ACCESSIBILITY</span><span class="service-arrow">↗</span></article>
+        <article class="service-row"><span class="service-no">05</span><span class="service-icon">⌘</span><div><h3>Custom development</h3><p>Hand-built HTML, CSS and JavaScript, shaped around your requirements.</p></div><span class="service-tags">CUSTOM CODE / PERFORMANCE</span><span class="service-arrow">↗</span></article>
       </div>
     </section>
 
-    <section class="work section-shell" id="work">
-      <div class="wrap"><div class="section-heading reveal"><div><div class="eyebrow">03 / THE WORK</div><h2>Ideas made <span class="muted-gradient">visible.</span></h2></div><p>A look at the kinds of digital experiences we create. Concept visuals are labelled clearly — no invented client results.</p></div>
-        <div class="work-grid">
-          <article class="work-card work-large reveal"><div class="work-visual visual-one"><div class="visual-window"><div class="visual-nav">NORTH / OBJECTS <span>MENU +</span></div><div class="visual-hero"><small>FORM MEETS FUNCTION</small><strong>Objects<br>with a point<br><i>of view.</i></strong><div class="visual-disc"></div></div><div class="visual-foot">A CONCEPT FOR A CONTEMPORARY BRAND <span>↗</span></div></div></div><div class="work-meta"><div><span>CONCEPT / 01</span><h3>Editorial brand experience</h3></div><span class="work-type">Brand website</span></div></article>
-          <article class="work-card reveal"><div class="work-visual visual-two"><div class="dashboard"><div class="dash-top">FORMA <span>OVERVIEW&nbsp;&nbsp; ↗</span></div><div class="dash-title">Your space.<br><em>Your rhythm.</em></div><div class="dash-blocks"><i></i><i></i><i></i></div><div class="dash-circle">F</div></div></div><div class="work-meta"><div><span>CONCEPT / 02</span><h3>Service business platform</h3></div><span class="work-type">Business site</span></div></article>
-          <article class="work-card reveal"><div class="work-visual visual-three"><div class="launch-card"><small>NEW / EVERYDAY</small><strong>Make room<br>for <i>better.</i></strong><div class="launch-pill">DISCOVER THE COLLECTION ↗</div></div></div><div class="work-meta"><div><span>CONCEPT / 03</span><h3>Product launch page</h3></div><span class="work-type">Landing page</span></div></article>
+    <section class="section work-section" id="work">
+      <div class="section-kicker"><span>03 / SELECTED CONCEPTS</span><span>EXPLORATIONS, NOT CLIENT CLAIMS</span></div>
+      <div class="section-heading"><h2 class="reveal">Ideas made<br><em>visible.</em></h2><p class="reveal">A look at the kinds of digital experiences we create. These are concept explorations, clearly labelled.</p></div>
+      <div class="work-grid">
+        <article class="work-card work-large reveal"><div class="work-visual visual-editorial"><div class="visual-top"><span>NORTH / OBJECTS</span><span>MENU +</span></div><div class="editorial-title">Objects<br>with a point<br><i>of view.</i></div><div class="editorial-bottom"><span>FORM MEETS FUNCTION</span><span>↗</span></div><div class="editorial-disc"></div></div><div class="work-caption"><div><span>CONCEPT / 01</span><h3>Editorial brand experience</h3></div><span>BRAND WEBSITE ↗</span></div></article>
+        <article class="work-card reveal"><div class="work-visual visual-wellness"><div class="wellness-top">FORMA <span>OVERVIEW ↗</span></div><div class="wellness-copy">Your space.<br><i>Your rhythm.</i></div><div class="wellness-sun"></div><div class="wellness-bottom">A QUIETER KIND OF EVERYDAY</div></div><div class="work-caption"><div><span>CONCEPT / 02</span><h3>Service business platform</h3></div><span>BUSINESS SITE ↗</span></div></article>
+        <article class="work-card reveal"><div class="work-visual visual-product"><div class="product-top">NEW / EVERYDAY</div><div class="product-copy">Make room<br>for <i>better.</i></div><div class="product-object"></div><div class="product-bottom">DISCOVER THE COLLECTION ↗</div></div><div class="work-caption"><div><span>CONCEPT / 03</span><h3>Product launch page</h3></div><span>LANDING PAGE ↗</span></div></article>
+      </div>
+      <div class="work-statement reveal"><span>THE WAY WE SEE IT</span><p>Less template.<br><em>More you.</em></p><span>YOUR BUSINESS ISN’T GENERIC. YOUR WEBSITE SHOULDN’T BE EITHER. ✳</span></div>
+    </section>
+
+    <section class="section demo-library" id="demo-library">
+      <div class="section-kicker"><span>04 / LIVE DEMO LIBRARY</span><span>8 CLICKABLE CONCEPT WEBSITES</span></div>
+      <div class="section-heading"><h2 class="reveal">Different ideas.<br><em>Different worlds.</em></h2><p class="reveal">Explore eight independent website concepts across restaurants, startups and everyday tools. Each opens as its own responsive demo.</p></div>
+      <div class="demo-browser">
+        <div class="demo-browser-top"><div class="demo-browser-dots"><i></i><i></i><i></i></div><div class="demo-browser-address"><span>⌕</span><span id="demo-current-url">sweb.studio / previews / ember-grain</span><span>↗</span></div><span class="demo-browser-live">LIVE PREVIEW</span></div>
+        <div class="demo-browser-body">
+          <aside class="demo-browser-sidebar">
+            <span class="demo-side-label">RESTAURANTS</span>
+            <button class="demo-choice active" data-demo-src="previews/restaurant-ember/index.html" data-demo-name="ember-grain"><b>01</b><span>Ember & Grain<small>Wood-fired kitchen</small></span></button>
+            <button class="demo-choice" data-demo-src="previews/restaurant-nami/index.html" data-demo-name="nami-ramen"><b>02</b><span>Nami Ramen Club<small>Japanese-inspired noodle bar</small></span></button>
+            <button class="demo-choice" data-demo-src="previews/restaurant-mela/index.html" data-demo-name="mela-house"><b>03</b><span>Mela House<small>Chai & chaat café</small></span></button>
+            <span class="demo-side-label">STARTUPS</span>
+            <button class="demo-choice" data-demo-src="previews/startup-pulse/index.html" data-demo-name="pulseboard"><b>04</b><span>Pulseboard<small>Team productivity</small></span></button>
+            <button class="demo-choice" data-demo-src="previews/startup-orbit/index.html" data-demo-name="orbit-metrics"><b>05</b><span>Orbit Metrics<small>Analytics platform</small></span></button>
+            <span class="demo-side-label">EVERYDAY</span>
+            <button class="demo-choice" data-demo-src="previews/daily-daymark/index.html" data-demo-name="daymark"><b>06</b><span>Daymark<small>Study planner</small></span></button>
+            <button class="demo-choice" data-demo-src="previews/daily-bookwell/index.html" data-demo-name="bookwell"><b>07</b><span>Bookwell<small>Appointment booking</small></span></button>
+            <button class="demo-choice" data-demo-src="previews/daily-homebase/index.html" data-demo-name="homebase"><b>08</b><span>Homebase<small>Personal dashboard</small></span></button>
+          </aside>
+          <div class="demo-viewport-wrap"><iframe id="demo-preview-frame" title="Interactive website concept preview" src="previews/restaurant-ember/index.html" loading="lazy"></iframe></div>
         </div>
+        <div class="demo-browser-foot"><span>8 ORIGINAL CONCEPTS</span><span>SWITCH A CONCEPT TO LOAD IT HERE ↗</span><span>RESPONSIVE PREVIEW</span></div>
       </div>
+      <p class="demo-disclaimer">These are original portfolio concept demos, not client projects or live businesses. Demo interactions are illustrative.</p>
     </section>
 
-    <section class="statement section-shell"><div class="wrap statement-inner reveal"><div class="eyebrow">THE WAY WE SEE IT</div><p>Less template.<br>More <span>you.</span></p><div class="statement-foot"><span>YOUR BUSINESS ISN’T GENERIC.<br>YOUR WEBSITE SHOULDN’T BE EITHER.</span><span class="statement-star">✳</span></div></div></section>
-
-    <section class="process section-shell" id="process">
-      <div class="wrap"><div class="section-heading reveal"><div><div class="eyebrow">04 / THE APPROACH</div><h2>From first thought<br>to <span class="muted-gradient">go-live.</span></h2></div><p>A straightforward process keeps the work collaborative, focused and transparent.</p></div>
-        <div class="process-grid">
-          <article class="process-card reveal"><span>01 / LISTEN</span><div class="process-icon">◎</div><h3>Discover</h3><p>We learn about your business, audience, goals and what success should look like.</p></article>
-          <article class="process-card reveal"><span>02 / SHAPE</span><div class="process-icon">⌗</div><h3>Plan</h3><p>We map the pages, content, features, timeline and project scope together.</p></article>
-          <article class="process-card reveal"><span>03 / CREATE</span><div class="process-icon">✳</div><h3>Design</h3><p>We develop a visual direction and refine the experience around your brand.</p></article>
-          <article class="process-card reveal"><span>04 / BUILD</span><div class="process-icon">⌘</div><h3>Develop</h3><p>We turn the approved direction into a responsive, custom-built website.</p></article>
-          <article class="process-card reveal"><span>05 / REFINE</span><div class="process-icon">↗</div><h3>Test</h3><p>We review layouts, links, forms and usability across screen sizes.</p></article>
-          <article class="process-card reveal"><span>06 / LAUNCH</span><div class="process-icon">↑</div><h3>Deliver</h3><p>We help publish the site and hand over the essentials for moving forward.</p></article>
+    <section class="spiral-section" id="atmosphere" aria-label="Vertical three-dimensional scroll experience">
+      <div class="spiral-sticky">
+        <div class="spiral-heading"><span>SCROLL STUDY / 001</span><p>Ideas have<br><em>another dimension.</em></p><small>SCROLL DOWN TO ROTATE THE FORM ↓</small></div>
+        <div class="spiral-stage">
+          <div class="helix-axis"></div>
+          <div class="helix-orbit"></div>
+          <div class="helix-card helix-card-1"><small>01 / STRATEGY</small><strong>Think<br>deeper.</strong><i>✳</i></div>
+          <div class="helix-card helix-card-2"><small>02 / DESIGN</small><strong>Shape<br>the idea.</strong><i>◈</i></div>
+          <div class="helix-card helix-card-3"><small>03 / BUILD</small><strong>Make it<br>real.</strong><i>⌘</i></div>
+          <div class="helix-card helix-card-4"><small>04 / MOMENTUM</small><strong>Move<br>forward.</strong><i>↗</i></div>
+          <div class="helix-card helix-card-5"><small>05 / PERSPECTIVE</small><strong>Find<br>new ground.</strong><i>◇</i></div>
+          <div class="helix-card helix-card-6"><small>06 / POSSIBILITY</small><strong>See<br>what’s next.</strong><i>✳</i></div>
+          <div class="helix-core"><span>S✳</span></div>
         </div>
+        <div class="spiral-foot"><span>ONE IDEA. A WHOLE NEW DIMENSION.</span><span>KEEP SCROLLING ↓</span></div>
       </div>
     </section>
 
-    <section class="pricing section-shell" id="pricing">
-      <div class="wrap"><div class="section-heading reveal"><div><div class="eyebrow">05 / CLEAR STARTING POINTS</div><h2>Choose your <span class="muted-gradient">starting line.</span></h2></div><p>These are starting prices. Final quotes depend on the pages, features, content and scope you need.</p></div>
-        <div class="pricing-grid">
-          <article class="price-card reveal"><div class="price-top"><span>01 / ESSENTIAL</span><span class="price-dot"></span></div><h3>Starter</h3><p class="price-desc">A clean online home for a small business or independent professional.</p><div class="price">₹5,000<span>+</span></div><div class="price-rule"></div><ul><li>1–3 page website</li><li>Responsive layout</li><li>Modern UI and clear structure</li><li>Contact form</li><li>Basic SEO setup</li><li>Deployment assistance</li></ul><a href="#contact" class="button button-ghost">Discuss Starter <span>↗</span></a></article>
-          <article class="price-card price-featured reveal"><div class="popular">MOST REQUESTED</div><div class="price-top"><span>02 / GROWTH</span><span class="price-dot"></span></div><h3>Business</h3><p class="price-desc">A fuller brand experience for businesses ready to grow their presence.</p><div class="price">₹12,000<span>+</span></div><div class="price-rule"></div><ul><li>5–8 page website</li><li>Custom design and motion</li><li>Services or portfolio sections</li><li>Advanced contact forms</li><li>Performance optimisation</li><li>2 rounds of revisions</li><li>30 days support</li></ul><a href="#contact" class="button button-primary">Discuss Business <span>↗</span></a></article>
-          <article class="price-card reveal"><div class="price-top"><span>03 / BESPOKE</span><span class="price-dot"></span></div><h3>Custom</h3><p class="price-desc">A tailored build for a more involved idea, platform or workflow.</p><div class="price price-quote">Let’s talk</div><div class="price-rule"></div><ul><li>Scope shaped around your needs</li><li>Custom interactions and features</li><li>Booking or commerce options</li><li>Advanced motion where useful</li><li>Maintenance options</li><li>Project-specific handover</li></ul><a href="#contact" class="button button-ghost">Plan a custom build <span>↗</span></a></article>
-        </div><p class="pricing-note">All prices are indicative starting points, not fixed quotes. We confirm scope and cost before work begins.</p>
-      </div>
+    <section class="section process-section" id="process">
+      <div class="section-kicker"><span>04 / THE APPROACH</span><span>STRAIGHTFORWARD BY DESIGN</span></div>
+      <div class="process-intro"><h2 class="reveal">From first thought<br>to <em>go-live.</em></h2><p class="reveal">A straightforward process keeps the work collaborative, focused and transparent. You’ll know what’s happening and what comes next.</p></div>
+      <div class="process-list"><article><span>01 / LISTEN</span><b>◎</b><div><h3>Discover</h3><p>We learn about your business, audience, goals and what success should look like.</p></div></article><article><span>02 / SHAPE</span><b>⌗</b><div><h3>Plan</h3><p>We map the pages, content, features, timeline and project scope together.</p></div></article><article><span>03 / CREATE</span><b>✳</b><div><h3>Design</h3><p>We develop a visual direction and refine the experience around your brand.</p></div></article><article><span>04 / BUILD</span><b>⌘</b><div><h3>Develop</h3><p>We turn the approved direction into a responsive, custom-built website.</p></div></article><article><span>05 / REFINE</span><b>↗</b><div><h3>Test</h3><p>We review layouts, links, forms and usability across screen sizes.</p></div></article><article><span>06 / LAUNCH</span><b>↑</b><div><h3>Deliver</h3><p>We help publish the site and hand over the essentials for moving forward.</p></div></article></div>
     </section>
 
-    <section class="faq section-shell"><div class="wrap faq-layout"><div class="reveal"><div class="eyebrow">A FEW GOOD QUESTIONS</div><h2>Before we<br>get <span class="muted-gradient">started.</span></h2><p class="faq-intro">A little clarity goes a long way. Here are a few things people often ask.</p></div><div class="faq-list reveal">
-      <details><summary>How long does a website take? <span>+</span></summary><p>It depends on the page count, content and features. We’ll agree on a realistic timeline after understanding the scope.</p></details>
-      <details><summary>Can you redesign my existing website? <span>+</span></summary><p>Yes. We can review what you already have and plan a refresh around your current goals and content.</p></details>
-      <details><summary>Will my website work on mobile? <span>+</span></summary><p>Responsive behaviour is part of the build, not an optional add-on. We check the experience across screen sizes.</p></details>
-      <details><summary>What do you need from me? <span>+</span></summary><p>Usually your business details, preferred style, key content, images or brand assets, and a clear idea of what the site should achieve.</p></details>
-      <details><summary>How is the final price decided? <span>+</span></summary><p>We estimate based on scope, number of pages, design complexity, integrations and functionality. You’ll receive a clear quote before the project starts.</p></details>
-    </div></div></section>
+    <section class="section pricing-section" id="pricing">
+      <div class="section-kicker"><span>05 / CLEAR STARTING POINTS</span><span>NO SURPRISES</span></div>
+      <div class="section-heading"><h2 class="reveal">Choose your<br><em>starting line.</em></h2><p class="reveal">Starting prices to make planning easier. Your final quote depends on the pages, features, content and scope you need.</p></div>
+      <div class="pricing-grid">
+        <article class="price-card reveal"><span class="plan-index">01 / ESSENTIAL</span><h3>Starter</h3><p class="plan-desc">A clean online home for a small business or independent professional.</p><div class="price">₹5,000<span>+</span></div><ul><li>1–3 page website</li><li>Responsive layout</li><li>Modern UI and clear structure</li><li>Contact form</li><li>Basic SEO setup</li><li>Deployment assistance</li></ul><a href="#contact" class="price-link">Discuss Starter <span>↗</span></a></article>
+        <article class="price-card featured reveal"><span class="popular">MOST REQUESTED</span><span class="plan-index">02 / GROWTH</span><h3>Business</h3><p class="plan-desc">A fuller brand experience for businesses ready to grow their presence.</p><div class="price">₹12,000<span>+</span></div><ul><li>5–8 page website</li><li>Custom design and motion</li><li>Services or portfolio sections</li><li>Advanced contact forms</li><li>Performance optimisation</li><li>2 rounds of revisions</li><li>30 days support</li></ul><a href="#contact" class="price-link">Discuss Business <span>↗</span></a></article>
+        <article class="price-card reveal"><span class="plan-index">03 / BESPOKE</span><h3>Custom</h3><p class="plan-desc">A tailored build for a more involved idea, platform or workflow.</p><div class="price custom-price">Let’s talk</div><ul><li>Scope shaped around your needs</li><li>Custom interactions and features</li><li>Booking or commerce options</li><li>Advanced motion where useful</li><li>Maintenance options</li><li>Project-specific handover</li></ul><a href="#contact" class="price-link">Plan a custom build <span>↗</span></a></article>
+      </div><p class="price-note">All prices are indicative starting points, not fixed quotes. We confirm scope and cost before work begins.</p>
+    </section>
 
-    <section class="contact section-shell" id="contact"><div class="wrap contact-panel reveal"><div class="contact-copy"><div class="eyebrow">06 / YOUR NEXT MOVE</div><h2>Have a good idea?<br><span>Let’s give it a home.</span></h2><p>Tell us what you’re building. We’ll take a look, ask the right questions and come back with a clear next step.</p><div class="contact-direct"><span>OR WRITE TO US DIRECTLY</span><a href="mailto:harshithmarella@gmail.com">harshithmarella@gmail.com ↗</a></div></div>
-      <form id="contactForm" action="https://formsubmit.co/harshithmarella@gmail.com" method="POST"><input type="hidden" name="_subject" value="New Project Inquiry — S Web Agency"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off">
-        <div class="form-row"><label>Your name<input name="name" required placeholder="Name"></label><label>Email address<input type="email" name="email" required placeholder="you@company.com"></label></div>
-        <label>What are you looking to build?<select name="project_type"><option value="">Choose a project type</option><option>Business website</option><option>Landing page</option><option>Website redesign</option><option>Custom development</option><option>Not sure yet</option></select></label>
-        <label>A little about the project<textarea name="message" required rows="4" placeholder="The idea, the goal, the features you have in mind…"></textarea></label>
-        <button class="button button-primary submit-button" id="submitBtn" type="submit">Send project enquiry <span>↗</span></button><p class="form-status" id="formStatus" role="status"></p>
-      </form>
-    </div></section>
+    <section class="faq-section section">
+      <div class="section-kicker"><span>GOOD TO KNOW</span><span>THE SMALL PRINT, MADE SIMPLE</span></div>
+      <div class="faq-layout"><h2 class="reveal">A few good<br><em>questions.</em></h2><div class="faq-list">
+        <details><summary>How long does a website take?<span>+</span></summary><p>It depends on the size and complexity. A focused landing page can move faster than a multi-page custom build. We’ll agree on a realistic timeline before starting.</p></details>
+        <details><summary>Can you redesign my existing website?<span>+</span></summary><p>Absolutely. We can review what you have, identify what needs to change and plan a refresh around your goals.</p></details>
+        <details><summary>Will my website work on mobile?<span>+</span></summary><p>Yes. Responsive behaviour is part of the build, not an optional extra.</p></details>
+        <details><summary>What do you need from me?<span>+</span></summary><p>A little context about your business, your audience, your goals and any content or references you already have. We’ll guide you through the rest.</p></details>
+        <details><summary>How is the final price decided?<span>+</span></summary><p>We consider the number of pages, features, content needs and overall complexity. You’ll receive a clear scope and quote before work begins.</p></details>
+      </div></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="contact-glow"></div><div class="section-kicker"><span>06 / YOUR NEXT MOVE</span><span>LET’S MAKE IT REAL</span></div><div class="contact-layout"><div class="contact-copy reveal"><p class="eyebrow">HAVE A GOOD IDEA?</p><h2>Let’s give it<br><em>a home.</em></h2><p>Tell us what you’re building. We’ll take a look, ask the right questions and come back with a clear next step.</p><a class="email-link" href="mailto:harshithmarella@gmail.com">harshithmarella@gmail.com <span>↗</span></a></div><form class="contact-form reveal" action="https://formsubmit.co/harshithmarella@gmail.com" method="POST"><input type="hidden" name="_subject" value="New S Web Agency project enquiry"><input type="hidden" name="_captcha" value="false"><div class="form-row"><label>Your name<input name="name" required placeholder="Your name"></label><label>Email address<input type="email" name="email" required placeholder="you@example.com"></label></div><label>What are you looking to build?<select name="project_type" required><option value="" selected disabled>Choose a project type</option><option>Business website</option><option>Landing page</option><option>Website redesign</option><option>Custom development</option><option>Not sure yet</option></select></label><label>A little about the project<textarea name="message" rows="4" required placeholder="The idea, the goal, the features you have in mind…"></textarea></label><button class="submit-button" type="submit">Send project enquiry <span>↗</span></button><p class="form-note">No pressure. Just a good place to start.</p></form></div></section>
   </main>
-
-  <footer class="footer"><div class="wrap footer-top"><a class="brand" href="#top"><span class="brand-mark">S</span><span>WEB<span class="brand-muted">AGENCY</span></span></a><p>Thoughtful websites for what comes next.</p><a class="back-top" href="#top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© 2026 S Web Agency</span><span>DESIGNED WITH INTENTION. BUILT WITH CARE.</span><span>INDIA ↗ EVERYWHERE</span></div></footer>
-  <script src="script.js" defer></script>
+  <footer class="site-footer"><a class="wordmark" href="#home"><span class="mark">S<span>✳</span></span><span class="wordmark-text">S / WEB<br><small>INDEPENDENT DIGITAL STUDIO</small></span></a><p>Thoughtful websites for what comes next.</p><a href="#home" class="back-top">BACK TO TOP ↑</a><div class="footer-bottom"><span>© 2026 S Web Agency</span><span>DESIGNED WITH INTENTION. BUILT WITH CARE.</span><span>INDIA ↗ EVERYWHERE</span></div></footer>
 </body>
 </html>
