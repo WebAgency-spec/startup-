@@ -1,57 +1,70 @@
-// Navbar scroll effect
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 40);
-});
+(() => {
+  const nav = document.getElementById('nav');
+  const menu = document.getElementById('menuToggle');
+  const links = document.getElementById('navLinks');
+  let ticking = false;
 
-// Mobile menu toggle
-const menuToggle = document.getElementById('menuToggle');
-const navLinks = document.getElementById('navLinks');
-
-menuToggle.addEventListener('click', () => {
-  navLinks.classList.toggle('open');
-});
-
-// Close menu when a link is clicked
-navLinks.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-  });
-});
-
-// Contact form submission (FormSubmit.co → harshithmarella@gmail.com)
-const form = document.getElementById('contactForm');
-const status = document.getElementById('formStatus');
-const submitBtn = document.getElementById('submitBtn');
-
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-
-  submitBtn.disabled = true;
-  submitBtn.textContent = 'Sending...';
-
-  try {
-    const formData = new FormData(form);
-    const response = await fetch(form.action, {
-      method: 'POST',
-      body: formData,
-      headers: {
-        'Accept': 'application/json'
-      }
-    });
-
-    if (response.ok) {
-      status.className = 'form-status success';
-      status.textContent = '✓ Message sent successfully! We’ll get back to you soon.';
-      form.reset();
-    } else {
-      throw new Error('Submission failed');
+  const updateNav = () => {
+    nav.classList.toggle('scrolled', window.scrollY > 24);
+    ticking = false;
+  };
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(updateNav);
+      ticking = true;
     }
-  } catch (err) {
-    status.className = 'form-status error';
-    status.textContent = 'Something went wrong. Please email us directly at harshithmarella@gmail.com';
-  } finally {
-    submitBtn.disabled = false;
-    submitBtn.textContent = 'Send Message';
+  }, { passive: true });
+
+  menu.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    menu.setAttribute('aria-expanded', String(open));
+    menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+  });
+  links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    links.classList.remove('open');
+    menu.setAttribute('aria-expanded', 'false');
+    menu.setAttribute('aria-label', 'Open navigation');
+  }));
+
+  const revealItems = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    revealItems.forEach(item => observer.observe(item));
+  } else {
+    revealItems.forEach(item => item.classList.add('is-visible'));
   }
-});
+
+  const form = document.getElementById('contactForm');
+  const status = document.getElementById('formStatus');
+  const submit = document.getElementById('submitBtn');
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    submit.disabled = true;
+    submit.textContent = 'Sending…';
+    status.textContent = '';
+    status.className = 'form-status';
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' }
+      });
+      if (!response.ok) throw new Error('Request failed');
+      status.textContent = '✓ Enquiry sent. We’ll be in touch soon.';
+      form.reset();
+    } catch {
+      status.textContent = 'Could not send right now. Please email harshithmarella@gmail.com directly.';
+      status.classList.add('error');
+    } finally {
+      submit.disabled = false;
+      submit.innerHTML = 'Send project enquiry <span>↗</span>';
+    }
+  });
+})();
